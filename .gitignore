@@ -1,0 +1,4 @@
+# never commit plain flags / secrets
+flag_plain.txt
+.env
+secret.txt
